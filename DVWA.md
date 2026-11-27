@@ -7,23 +7,23 @@ Utilizando os mesmos txt que criamos com usuarios e senhas do ataque de ftp, vam
 <img width="1003" height="587" alt="image" src="https://github.com/user-attachments/assets/683924b6-9b09-4155-8263-08d5df5a6840" />
 
 Mas infelizmente este ataque não consegui realizar com sucesso segue minhas tentativas:
-Primeiro seguindo a aula, (onde a professora tambem não realizou o ataque com sucesso)tentei utilizar o comando.
+Primeiro seguindo a aula, (onde a professora tambem não realizou o ataque com sucesso)tentei utilizar o comando. \
 **medusa -h 192.168.1.161 -U users.txt -P passwords.txt -M http \
 -m PAGE:'/dvwa/login.php' \
 -m FORM 'username=^USER^&password=^PASS^Login=Login'\
--m 'FAIL=Login failed' -t 6**.
+-m 'FAIL=Login failed' -t 6**. \
 Porem da mesma forma que no video, apareceu varios sucessos em um deles esta a senha correta, mas existem falhas no codigo.
-Apos pedir uma orientação ao Antigravity como da ultima vez ele me ajudou a chegar no seguinte codigo:
+Apos pedir uma orientação ao Antigravity como da ultima vez ele me ajudou a chegar no seguinte codigo: \
 
 **medusa -h 192.168.1.161 -U users.txt -P passwords.txt -M web-form \
 -m FORM:'/dvwa/login.php' \
 -m FORM-DATA:'post?username=&password=&Login=Login' \
 -m DENY-SIGNAL:'Login failed' \
--t 6**.
+-t 6**.  \
 Conforme o Agente Ia aquele comando anterior misturava comandos do Medusa com Hidra por isso esta errado, mas mesmo assim não obtive resultados aceitaveis.
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c9395689-7fdd-4ecc-89b0-7a73bb6959be" />
 
- Segue a explicação do Antigravity 
+ Segue a explicação do Antigravity \
 "Olha que achado importante! O seu comando rodou direitinho, e o próprio terminal explicou o motivo: error code 302.
 
 No protocolo web (HTTP), o código 302 significa redirecionamento (o servidor diz "vá para outra página" antes de mostrar o resultado). A página /dvwa/login.php faz esse redirecionamento depois do envio, e o módulo web-form do Medusa não sabe acompanhar redirecionamentos 302 — por isso ele trava com erro.
