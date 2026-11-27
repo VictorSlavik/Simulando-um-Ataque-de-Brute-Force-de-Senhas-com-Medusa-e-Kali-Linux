@@ -23,7 +23,7 @@ Apos pedir uma orientação ao Antigravity como da ultima vez ele me ajudou a ch
 Conforme o Agente Ia aquele comando anterior misturava comandos do Medusa com Hidra por isso esta errado, mas mesmo assim não obtive resultados aceitaveis.
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c9395689-7fdd-4ecc-89b0-7a73bb6959be" />
 
-Segue a explicação do Antigravity 
+ Segue a explicação do Antigravity 
 "Olha que achado importante! O seu comando rodou direitinho, e o próprio terminal explicou o motivo: error code 302.
 
 No protocolo web (HTTP), o código 302 significa redirecionamento (o servidor diz "vá para outra página" antes de mostrar o resultado). A página /dvwa/login.php faz esse redirecionamento depois do envio, e o módulo web-form do Medusa não sabe acompanhar redirecionamentos 302 — por isso ele trava com erro.
@@ -44,7 +44,7 @@ Alterei a configuração para low dentro da pagina para ver se resolvia e nada, 
 -m FORM-DATA:'get?username=&password=&Login=Login' \
 -m DENY-SIGNAL:'Username and/or password incorrect.' \
 -m CUSTOM-HEADER:'Cookie: security=low; PHPSESSID=86f641030aae5b6f3621dd39d1e11451' \
--t 6**, conforme solicitado pelo Agente e nada
+-t 6** conforme solicitado pelo Agente e nada
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f275ba8c-9612-45db-94e4-2c243671f6b3" />
 Enfim não Obtive o sucesso desejado, mas foram muitas horas gastas tentando resolver este problema, agradeço ao instrutor, por me ajudar a entender coisas que antes não entendia, mas se a intenção era que nós fazer descobrir por conta falhei aqui.
 
