@@ -50,5 +50,5 @@ Alterei a configuração para low dentro da pagina para ver se resolvia e nada, 
 
 conforme solicitado pelo Agente e nada
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f275ba8c-9612-45db-94e4-2c243671f6b3" />
-Enfim não Obtive o sucesso desejado, mas foram muitas horas gastas tentando resolver este problema, agradeço ao instrutor, por me ajudar a entender coisas que antes não entendia, mas se a intenção era que nós fazer descobrir por conta falhei aqui.
+Enfim não Obtive o sucesso desejado, mas foram muitas horas gastas tentando resolver este problema, agradeço ao instrutor, por me ajudar a entender coisas que antes não entendia, mas se a intenção era nós fazer descobrir por conta, falhei aqui.
 
