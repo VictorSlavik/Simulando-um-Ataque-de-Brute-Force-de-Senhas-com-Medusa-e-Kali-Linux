@@ -20,8 +20,9 @@ Apos feito isso podemos iniciar o ataque utilizando o seguinte comando:
 **medusa -h 192.168.1.161 -U users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50**  
 
 Explicação sobre o comando  
-Sobre o -T 50: o -t (minúsculo) define quantas tentativas rodam ao mesmo tempo no alvo; já o -T (maiúsculo) define quantos computadores diferentes testam em paralelo. Como só tem um IP (-h 192.168.1.161), não precisa do -T 50 (não dá erro, só não tem efeito com 1 alvo).
-Usar *-p* garante que cada usuário receba só 1 tentativa por vez, que é a essência do password spraying em ambientes reais para evitar bloqueio de contas.
+Sobre o -T 50: o -t (minúsculo) define quantas tentativas rodam ao mesmo tempo no alvo; já o -T (maiúsculo) define quantos computadores diferentes testam em paralelo. Como só tem um IP (-h 192.168.1.161), não precisa do -T 50 (não dá erro, só não tem efeito com 1 alvo).  
+
+Usar *-p* garante que cada usuário receba só 1 tentativa por vez, que é a essência do password spraying em ambientes reais para evitar bloqueio de contas.  
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7ff333f7-a67a-46ae-ba1e-517bdd57aa1a" />
 E com isso conseguimos encontrar um usuario vuneravel com senha fraca que tem acesso privilegiado a rede.
 
