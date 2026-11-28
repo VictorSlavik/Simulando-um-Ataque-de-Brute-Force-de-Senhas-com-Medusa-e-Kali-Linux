@@ -39,13 +39,13 @@ Para achar o seu PHPSESSID: na aba do DVWA aberta no navegador do Kali, aperte F
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3ae143f1-9fe0-447a-9fe3-5a059ee7cf00" />
-Alterei a configuração para low dentro da pagina para ver se resolvia e nada, ate alterei o codigo para \
+Alterei a configuração para low dentro da pagina para ver se resolvia e nada, ate alterei o codigo para: \
 **medusa -h 192.168.1.161 -U users.txt -P passwords.txt -M web-form \
 -m FORM:'/dvwa/vulnerabilities/brute/index.php' \
 -m FORM-DATA:'get?username=&password=&Login=Login' \
 -m DENY-SIGNAL:'Username and/or password incorrect.' \
 -m CUSTOM-HEADER:'Cookie: security=low; PHPSESSID=86f641030aae5b6f3621dd39d1e11451' \
--t 6**  \
+-t 6** \
 conforme solicitado pelo Agente e nada
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f275ba8c-9612-45db-94e4-2c243671f6b3" />
 Enfim não Obtive o sucesso desejado, mas foram muitas horas gastas tentando resolver este problema, agradeço ao instrutor, por me ajudar a entender coisas que antes não entendia, mas se a intenção era que nós fazer descobrir por conta falhei aqui.
