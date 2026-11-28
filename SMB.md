@@ -8,7 +8,7 @@ Em outras palavras o que vamos fazer e um ataque de brute force silencioso, para
 
 Voltando ao metasploitable, vamos descobrir quais usuarios expõe no SMB usando uma ferramenta que já vem no Kali.  
 Para isso podemos Utilizar o seguinte comando:  
-**enum4linux -U Nosso-ip (enum4linux -U 192.168.1.161)**  
+**enum4linux -U Ip-do-Alvo (enum4linux -U 192.168.1.161)**  
 Mas este comando mostra muitas informações, para resumir podemos mudar o comando para **enum4linux -U 192.168.1.161 | grep "user:"**
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/56fd0861-e9c4-4073-b111-2170d7618a3e" />
 
