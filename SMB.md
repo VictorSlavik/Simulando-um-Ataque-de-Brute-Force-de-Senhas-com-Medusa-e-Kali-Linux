@@ -1,8 +1,8 @@
 # Password Spraying em SMB com enumeração de usuários
 
 Antes de mais nada o que significa cada coisa:  
-SMB: é o protocolo usado para compartilhar pastas e arquivos na rede (rodando nas portas 139 e 445).
-Enumeração de usuários: antes de testar senhas, descobrimos quais contas existem no servidor.
+SMB: é o protocolo usado para compartilhar pastas e arquivos na rede (rodando nas portas 139 e 445).  
+Enumeração de usuários: antes de testar senhas, descobrimos quais contas existem no servidor.  
 Password Spraying: em vez de testar várias senhas em um usuário só (o que costuma bloquear a conta), testamos uma única senha comum contra vários usuários.  
 Em outras palavras o que vamos fazer e um ataque de bruta force silencioso, para isso vamos testar poucas variações de  senhas em muito usuarios. Com isso evitamos de ser dectados por sistemas de falhas de login muitas vezes e temos um alcance maior em varios usuarios que tem acesso a rede.  
 
